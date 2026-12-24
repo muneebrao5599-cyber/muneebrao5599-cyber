@@ -1,4 +1,4 @@
-# Rao Munib Zia
+# Rao Muneeb Zia
 
 I edit video, make UGC-style ads with AI, and manage social media. I'm also a Computer Science student at NUTECH, Islamabad, and I build software.
 
