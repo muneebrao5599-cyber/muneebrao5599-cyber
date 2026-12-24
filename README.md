@@ -1,6 +1,6 @@
 # Rao Muneeb Zia
 
-I edit video, make UGC-style ads with AI, and manage social media. I'm also a Computer Science student at NUTECH, Islamabad, and I build software.
+I'm a full stack developer, video editor and social media manager, and a Computer Science student at NUTECH, Islamabad (graduating June 2027). I build web applications, frontend and backend, with Python, FastAPI, JavaScript and SQL.
 
 **[See my portfolio](https://muneebrao5599-cyber.github.io)** · [Video and social media CV](https://muneebrao5599-cyber.github.io/cv-content.pdf) · [Software CV](https://muneebrao5599-cyber.github.io/cv-software.pdf)
 
