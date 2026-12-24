@@ -11,11 +11,12 @@ I edit video, make UGC-style ads with AI, and manage social media. I'm also a Co
 | Project | What it is |
 | --- | --- |
 | [AgentGuard](https://github.com/muneebrao5599-cyber/agentguard) | Final year project, in progress. Checks what AI agents are about to do, then allows it, blocks it or asks a person. |
+| [GoldSim](https://github.com/muneebrao5599-cyber/goldsim) | Gold trading practice simulator: replay a day and practise without risking real money. Full code. |
 | [Nabz](https://github.com/muneebrao5599-cyber/nabz) | Laboratory and clinic system: orders, results, reports, appointments, stock and billing. |
 | [Baithak](https://github.com/muneebrao5599-cyber/baithak) | Short-stay room sharing website for guests, hosts and administrators. Full code. |
 | [Chinar House](https://github.com/muneebrao5599-cyber/chinar-house) | Hotel booking website and front desk system in one. Full code. |
 
-Built with Python, SQLite, HTML and CSS, with AI assistance. They are working prototypes, and the people and records in them are made up.
+Built mainly with Python, SQLite, JavaScript, HTML and CSS, with AI assistance. They are working prototypes, and the people and records in them are made up.
 
 ## Video and social media
 
