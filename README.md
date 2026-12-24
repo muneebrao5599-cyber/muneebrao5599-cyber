@@ -27,4 +27,4 @@ Built mainly with Python, SQLite, JavaScript, HTML and CSS, with AI assistance. 
 
 ## Contact
 
-[WhatsApp](https://wa.me/923481687318) · [muneebrao6789@gmail.com](mailto:muneebrao6789@gmail.com)
+[WhatsApp](https://wa.me/923481687318) · [LinkedIn](https://www.linkedin.com/in/rao-muneeb-z-719787291) · [muneebrao6789@gmail.com](mailto:muneebrao6789@gmail.com)
